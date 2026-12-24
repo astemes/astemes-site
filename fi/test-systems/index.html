@@ -43,7 +43,6 @@
     <li><a href="/fi/tester-modernization/">Modernisointi</a></li>
     <li><a href="/fi/software-training/">Ohjelmistot ja koulutus</a></li>
     <li><a href="/fi/about/">Tietoa meistä</a></li>
-    <li><a href="#contact">Yhteystiedot</a></li>
     <li class="nav-lang-mobile"><a href="/test-systems/">EN</a> <a href="/fi/test-systems/" class="active">FI</a> <a href="/sv/test-systems/">SV</a></li>
   </ul>
   <div class="nav-lang">
@@ -209,7 +208,7 @@
   }
 
   // Close menu when a link is tapped
-  document.querySelectorAll('.nav-links a').forEach(function(link) {
+  document.querySelectorAll('.nav-links a, .nav-cta').forEach(function(link) {
     link.addEventListener('click', function() {
       document.querySelector('.nav-links').classList.remove('open');
       document.querySelector('.nav-hamburger').classList.remove('active');

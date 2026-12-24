@@ -53,7 +53,6 @@
     <li><a href="/tester-modernization/" class="active" aria-current="page">Modernization</a></li>
     <li><a href="/software-training/">Software &amp; training</a></li>
     <li><a href="/about/">About</a></li>
-    <li><a href="#contact">Contact</a></li>
     <li class="nav-lang-mobile"><a href="/tester-modernization/" class="active">EN</a> <a href="/fi/tester-modernization/">FI</a> <a href="/sv/tester-modernization/">SV</a></li>
   </ul>
   <div class="nav-lang">
@@ -193,7 +192,7 @@
   }
 
   // Close menu when a link is tapped
-  document.querySelectorAll('.nav-links a').forEach(function(link) {
+  document.querySelectorAll('.nav-links a, .nav-cta').forEach(function(link) {
     link.addEventListener('click', function() {
       document.querySelector('.nav-links').classList.remove('open');
       document.querySelector('.nav-hamburger').classList.remove('active');

@@ -43,7 +43,6 @@
     <li><a href="/sv/tester-modernization/">Modernisering</a></li>
     <li><a href="/sv/software-training/">Mjukvara och utbildning</a></li>
     <li><a href="/sv/about/" class="active" aria-current="page">Om oss</a></li>
-    <li><a href="#contact">Kontakt</a></li>
     <li class="nav-lang-mobile"><a href="/about/">EN</a> <a href="/fi/about/">FI</a> <a href="/sv/about/" class="active">SV</a></li>
   </ul>
   <div class="nav-lang">
@@ -281,7 +280,7 @@
   }
 
   // Close menu when a link is tapped
-  document.querySelectorAll('.nav-links a').forEach(function(link) {
+  document.querySelectorAll('.nav-links a, .nav-cta').forEach(function(link) {
     link.addEventListener('click', function() {
       document.querySelector('.nav-links').classList.remove('open');
       document.querySelector('.nav-hamburger').classList.remove('active');

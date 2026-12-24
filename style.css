@@ -862,7 +862,7 @@ footer {
 @media (max-width: 1080px) {
   nav { padding: 1.25rem 2rem; }
   .nav-hamburger { display: block; }
-  .nav-cta { display: none; }
+  .nav-cta { margin-left: auto; margin-right: 1rem; padding: 0.55rem 0.9rem; font-size: 0.7rem; z-index: 1000; }
   .nav-lang { display: none; }
   .nav-links {
     display: none;
@@ -917,4 +917,12 @@ footer {
   .process-grid, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
   footer { flex-direction: column; gap: 1rem; padding: 2rem; }
   .about-values { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+@media (max-width: 480px) {
+  nav { padding: 1.1rem 1.25rem; }
+  .nav-logo img { height: 19px; }
+  .nav-logo-text { font-size: 1.2rem; }
+  .contact-grid > div, .contact-input { min-width: 0; }
+  .contact-form-box { padding: 1.5rem; }
+  .nav-cta { margin-right: 0.5rem; padding: 0.5rem 0.7rem; font-size: 0.65rem; letter-spacing: 0.03em; }
 }
