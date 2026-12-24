@@ -367,7 +367,6 @@ nav {
 /* sub-page hero: longer headline, so a smaller size than the front page */
 .hero-sub h1 { font-size: clamp(2.2rem, 4.2vw, 3.8rem); line-height: 1.08; }
 .hero-sub .hero-actions { flex-wrap: wrap; }
-#signs .solutions-grid { margin-top: 3rem; }
 
 /* ── BADGE BAR ── */
 .badge-bar {
