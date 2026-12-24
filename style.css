@@ -857,6 +857,7 @@ footer {
 }
 @media (max-width: 480px) {
   .hero:not(.hero-sub) h1 { font-size: 2.35rem; }
+  .hero h1 em { display: inline; }
 }
 @media (max-width: 1080px) {
   nav { padding: 1.25rem 2rem; }
