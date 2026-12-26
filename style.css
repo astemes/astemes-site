@@ -927,3 +927,6 @@ footer {
   .contact-form-box { padding: 1.5rem; }
   .nav-cta { margin-right: 0.5rem; padding: 0.5rem 0.7rem; font-size: 0.65rem; letter-spacing: 0.03em; }
 }
+@media (min-width: 1081px) {
+  #offer .services-grid { grid-template-columns: repeat(2, 1fr); }
+}
