@@ -63,7 +63,7 @@ nav {
   align-items: center;
   justify-content: space-between;
   padding: 1.25rem 4rem;
-  background: rgba(33,33,33,0.85);
+  background: rgba(33,33,33,0.96);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
@@ -370,9 +370,54 @@ nav {
 .hero-sub h1 { font-size: clamp(2.2rem, 4.2vw, 3.8rem); line-height: 1.08; }
 #steps .steps { margin-top: 3rem; }
 
-/* pages without a hero animation */
-.hero-short { min-height: 0; padding: 11rem 4rem 6rem; }
-.nav-links a.active { color: var(--text); }
+/* header of the inner pages: light and compact, so that it is clear the page changed */
+.page-head {
+  position: relative;
+  z-index: 1;
+  background: var(--accent2);
+  color: #212121;
+  padding: 8.5rem 4rem 3.5rem;
+}
+.page-head-inner {
+  max-width: 1072px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+}
+.page-crumb {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #37474F;
+  margin-bottom: 1.5rem;
+}
+.page-crumb a { color: inherit; }
+.page-head h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.25rem;
+}
+.page-head h1 em { font-style: normal; color: #455A64; }
+.page-head-body { font-weight: 400; max-width: 640px; margin-bottom: 2rem; color: #37474F; }
+.page-head .btn-primary { display: inline-block; background: #212121; }
+.page-head-icon {
+  flex: 0 0 auto;
+  width: 200px;
+  color: #607D8B;
+  font-family: 'DM Mono', monospace;
+  font-size: 5.5rem;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+}
+.page-head-icon svg { display: block; width: 100%; height: auto; }
+.nav-links a.active { color: var(--text); box-shadow: 0 6px 0 -4px var(--accent); }
 
 /* ── BADGE BAR ── */
 .badge-bar {
@@ -903,7 +948,7 @@ footer {
     color: var(--text);
   }
   .hero { padding: 8rem 2rem 4rem; flex-direction: column; justify-content: flex-start; }
-  .hero-short { padding: 8rem 2rem 4rem; }
+  .page-head { padding: 7.5rem 2rem 3rem; }
   .hero-content { flex: 0 0 auto; max-width: none; }
   /* show the animation on mobile, stacked under the copy; swipe to change it */
   .hero-visual { flex: 0 0 auto; width: 100%; max-width: 560px; margin: 2.5rem auto 0; }
@@ -921,6 +966,10 @@ footer {
 }
 @media (max-width: 480px) {
   nav { padding: 1.1rem 1.25rem; }
+  .page-head { padding: 6.75rem 2rem 2.5rem; }
+  .page-head h1 { font-size: 1.7rem; }
+  .page-head-inner { flex-direction: column-reverse; align-items: flex-start; gap: 1.25rem; }
+  .page-head-icon { width: 64px; font-size: 1.9rem; text-align: left; }
   .nav-logo img { height: 19px; }
   .nav-logo-text { font-size: 1.2rem; }
   .contact-grid > div, .contact-input { min-width: 0; }
